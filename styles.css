@@ -358,3 +358,24 @@ html{scroll-padding-top:var(--sticky-h,11rem)}
   .oe-box.pm,.oe-box.eve{background:#fff;color:#000;border:1px solid #000}
   .day.legal{background:#fff}
 }
+
+
+/* Big section titles sit outside and above each content box */
+.section-block{margin:2rem auto 1.5rem}
+.hero + .section-block{margin-top:0}
+.section-heading{
+  margin:0 auto 1rem;
+  padding:0 1rem;
+  max-width:var(--max-width);
+  text-align:center;
+  font-family:var(--hero-font,var(--font-title));
+  font-size:2.4rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  line-height:1.2;
+  color:var(--accent-2);
+}
+.section-block > .section-box{margin-top:0}
+.section-block > .section-box > .part:first-child{margin-top:0;padding-top:0;border-top:0}
+@media (max-width:720px){.section-heading{font-size:1.8rem}}
+@media print{.section-heading{color:#000}}
